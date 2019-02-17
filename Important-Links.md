@@ -1,0 +1,1 @@
+[Error Handling in global asax](https://forums.asp.net/t/1505777.aspx?Error+Handling+in+global+asax)
